@@ -1,0 +1,328 @@
+/* Author: Brent Yram Buce | SECTION / CLASS: IT252 WEBPROG */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b1120;
+    color: white;
+    line-height: 1.6;
+}
+
+/* MAIN HEADER */
+.main-header {
+    background-color: #111c32;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo h1 {
+    color: #00bfff;
+    font-size: 30px;
+}
+
+.logo p {
+    color: #b8c7dc;
+}
+
+/* NAVIGATION BAR */
+.main-header nav {
+    display: flex;
+    gap: 30px;
+}
+
+.main-header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-header nav a:hover {
+    color: #00bfff;
+}
+
+/* MAIN PROFILE SECTION */
+.profile-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 60px 10%;
+}
+
+.profile-image img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #00bfff;
+}
+
+.profile-info {
+    max-width: 550px;
+}
+
+.profile-info h1 {
+    font-size: 38px;
+    margin: 5px 0;
+}
+
+.profile-info h3 {
+    color: #00bfff;
+    margin-bottom: 15px;
+}
+
+.profile-info p {
+    color: #b8c7dc;
+    margin-bottom: 25px;
+}
+
+.welcome-text {
+    color: #00bfff;
+    text-align: left;
+    font-size: 25px;
+    margin-bottom: 10px;
+    margin-right: 450px;
+}
+
+/* EXPLORE MY SKILLS BUTTON */
+.profile-info a {
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+/* BUTTON HOVER EFFECT */
+.profile-info a:hover {
+    background-color: #00bfff !important;
+    color: #0b1120 !important;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 191, 255, 0.4);
+}
+
+/* ABOUT ME SECTION */
+.about-section {
+    background-color: #111c32;
+    text-align: center;
+    padding: 45px 15%;
+}
+
+.about-section h2,
+.hobbies-section h2 {
+    color: #00bfff;
+    margin-bottom: 20px;
+}
+
+/* HOBBIES SECTION */
+.hobbies-section {
+    text-align: center;
+    padding: 50px 10%;
+}
+
+.hobbies-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+
+/* HOBBY CARDS */
+.hobby-card {
+    font-size: 15px;
+    background-color: #16243d;
+    padding: 25px;
+    border-radius: 12px;
+    width: 30%;
+    border: 1px solid #263b5c;
+
+    /* CSS TRANSITION */
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.hobby-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    border: 1px solid #00bfff;
+    box-shadow: 0 8px 20px rgba(0, 191, 255, 0.2);
+}
+
+
+.hobby-card h3 {
+    color: #00bfff;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #111c32;
+    text-align: center;
+    padding: 20px;
+    color: #b8c7dc;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .profile-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hobbies-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hobby-card {
+        width: 100%;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+}
+
+/* SKILLS SECTION */
+
+.skills-section {
+    text-align: center;
+    padding: 50px 10%;
+}
+
+.skills-section h2 {
+    color: #00bfff;
+    margin-bottom: 15px;
+}
+
+.skills-section > p {
+    color: #b8c7dc;
+    margin-bottom: 30px;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* SKILLS CARDS */
+.skill-card {
+    background-color: #16243d;
+    border: 1px solid #263b5c;
+    border-radius: 12px;
+    padding: 25px;
+    width: 250px;
+
+    /* CSS TRANSITION */
+    transition: all 0.3s ease;
+}
+
+/* SKILLS CARD HOVER */
+.skill-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    border: 1px solid #00bfff;
+    box-shadow: 0 8px 20px rgba(0, 191, 255, 0.3);
+}
+
+.skill-card h3 {
+    color: #00bfff;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #b8c7dc;
+    margin-bottom: 8px;
+}
+
+.skill-card h3 {
+    color: #00bfff;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #b8c7dc;
+    margin-bottom: 8px;
+}
+
+/* CONTACT PAGE */
+
+.contact-section {
+    text-align: center;
+    padding: 50px 10%;
+}
+
+.contact-section h2 {
+    color: #00bfff;
+    margin-bottom: 15px;
+}
+
+.contact-section > p {
+    color: #b8c7dc;
+    margin-bottom: 30px;
+}
+
+/* CONTACT CARD */
+.contact-card {
+    background-color: #16243d;
+    border: 1px solid #263b5c;
+    border-radius: 15px;
+    padding: 35px;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+
+    /* CSS TRANSITION */
+    transition: all 0.3s ease;
+}
+
+/* CONTACT CARD HOVER */
+.contact-card:hover {
+    transform: translateY(-8px);
+    border: 1px solid #00bfff;
+    box-shadow: 0 8px 20px rgba(0, 191, 255, 0.3);
+}
+
+.contact-card h3 {
+    color: #00bfff;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+.contact-card p {
+    color: #b8c7dc;
+    margin-bottom: 15px;
+}
+
+.contact-card strong {
+    color: white;
+}
+
+.contact-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact-info a {
+    color: #00bfff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.thank-you {
+    margin-top: 30px;
+    color: #00bfff;
+}
+
