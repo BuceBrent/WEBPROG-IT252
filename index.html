@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bake'd | Pastry Shop</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#home">
+            <img src="images/logo.png" alt="bake'd Logo" class="brand-logo">
+            <span class="brand-name">bake'd<span>.</span></span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#menu">Our Menu</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                <li class="nav-item ms-lg-3">
+                    <a class="btn btn-main" href="#order">Order Now</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- HOME / SHOWCASE CAROUSEL -->
+<section id="home">
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+
+        <!-- CAROUSEL INDICATORS -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel"
+                data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+
+            <button type="button" data-bs-target="#heroCarousel"
+                data-bs-slide-to="1" aria-label="Slide 2"></button>
+
+            <button type="button" data-bs-target="#heroCarousel"
+                data-bs-slide-to="2" aria-label="Slide 3"></button>
+
+            <button type="button" data-bs-target="#heroCarousel"
+                data-bs-slide-to="3" aria-label="Slide 4"></button>
+
+            <button type="button" data-bs-target="#heroCarousel"
+                data-bs-slide-to="4" aria-label="Slide 5"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+            <!-- SHOWCASE PHOTO 1 -->
+            <div class="carousel-item active">
+                <img src="images/showcase1.jpg"
+                    class="d-block w-100 hero-img"
+                    alt="Pastry showcase 1">
+
+                <div class="carousel-caption">
+                    <span class="eyebrow">FRESHLY MADE WITH LOVE</span>
+                    <h1>Sweet Moments<br>Begin Here.</h1>
+                    <p>Discover delicious treats made to make your day sweeter.</p>
+                    <a href="#menu" class="btn btn-main">Explore Our Menu</a>
+                </div>
+            </div>
+
+            <!-- SHOWCASE PHOTO 2 -->
+            <div class="carousel-item">
+                <img src="images/showcase2.jpg"
+                    class="d-block w-100 hero-img"
+                    alt="Pastry showcase 2">
+
+                <div class="carousel-caption">
+                    <span class="eyebrow">MADE FOR EVERY OCCASION</span>
+                    <h1>A Little Treat,<br>A Lot of Happiness.</h1>
+                    <p>Find something special for yourself and your loved ones.</p>
+                    <a href="#menu" class="btn btn-main">View Products</a>
+                </div>
+            </div>
+
+            <!-- SHOWCASE PHOTO 3 -->
+            <div class="carousel-item">
+                <img src="images/showcase3.jpg"
+                    class="d-block w-100 hero-img"
+                    alt="Pastry showcase 3">
+
+                <div class="carousel-caption">
+                    <span class="eyebrow">YOUR FAVORITE SWEET TREATS</span>
+                    <h1>Made to Be<br>Shared and Loved.</h1>
+                    <p>Browse our selection of delightful pastries.</p>
+                    <a href="#order" class="btn btn-main">Order Now</a>
+                </div>
+            </div>
+
+            <!-- SHOWCASE PHOTO 4 -->
+            <div class="carousel-item">
+                <img src="images/showcase4.jpg"
+                    class="d-block w-100 hero-img"
+                    alt="Pastry showcase 4">
+
+                <div class="carousel-caption">
+                    <span class="eyebrow">A TASTE OF HAPPINESS</span>
+                    <h1>Every Bite<br>Made Special.</h1>
+                    <p>Enjoy delightful treats for every occasion.</p>
+                    <a href="#menu" class="btn btn-main">Explore Our Menu</a>
+                </div>
+            </div>
+
+            <!-- SHOWCASE PHOTO 5 -->
+            <div class="carousel-item">
+                <img src="images/showcase5.jpg"
+                    class="d-block w-100 hero-img"
+                    alt="Pastry showcase 5">
+
+                <div class="carousel-caption">
+                    <span class="eyebrow">SOMETHING TO LOVE</span>
+                    <h1>Happiness Is<br>Freshly Baked.</h1>
+                    <p>Discover something delicious today.</p>
+                    <a href="#order" class="btn btn-main">Order Now</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- PREVIOUS BUTTON -->
+        <button class="carousel-control-prev" type="button"
+            data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <!-- NEXT BUTTON -->
+        <button class="carousel-control-next" type="button"
+            data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section id="about" class="section-padding">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+                <img src="images/showcase5.jpg"
+                    class="img-fluid w-100 about-img rounded-4 shadow-sm"
+                    alt="Our delicious pastries">
+            </div>
+
+            <div class="col-lg-6">
+                <span class="section-label">GET TO KNOW US</span>
+                <h2>Something Sweet<br>for Every Moment.</h2>
+
+                <p>
+                    Welcome to bake'd! We are a pastry business
+                    dedicated to bringing delightful treats to every occasion.
+                    Discover our selection of delicious products made
+                    for sharing and enjoying.
+                </p>
+
+                <p>
+                    Whether you're celebrating a special day or simply
+                    craving something sweet, we have something for you.
+                </p>
+
+                <a href="#menu" class="btn btn-main">Discover Our Menu</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- MENU SECTION: 10 PRODUCTS -->
+<section id="menu" class="section-padding menu-section">
+    <div class="container">
+
+        <div class="text-center section-heading">
+            <span class="section-label">MADE FOR YOU</span>
+            <h2>Explore Our Menu</h2>
+            <p>Find your next favorite treat.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- PRODUCT 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card product-card h-100">
+                    <img src="images/product1.jpg" class="card-img-top" alt="Vanilla lemon cupcake">
+
+                    <div class="card-body">
+                        <span class="badge product-badge">BEST SELLER</span>
+
+                        <h5 class="card-title mt-2">
+                            Moist vanilla lemon cupcake with blueberries on top
+                        </h5>
+
+                        <p class="card-text">
+                            A soft vanilla cupcake with a refreshing hint of lemon, topped with fresh blueberries.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <strong class="price">₱60.00/pc</strong>
+
+                            <button class="btn btn-outline-main view-details-btn"
+                                data-name="Moist Vanilla Lemon Cupcake with Blueberries"
+                                data-description="A soft vanilla cupcake with a refreshing hint of lemon, topped with fresh blueberries."
+                                data-price="₱60.00/pc"
+                                data-image="images/product1.jpg">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card product-card h-100">
+                    <img src="images/product2.jpg" class="card-img-top" alt="Chocolate cupcake with KitKat">
+
+                    <div class="card-body">
+                        <span class="badge product-badge">POPULAR</span>
+
+                        <h5 class="card-title mt-2">
+                            Moist chocolate cupcake with KitKat
+                        </h5>
+
+                        <p class="card-text">
+                            A rich chocolate cupcake topped with crunchy KitKat pieces for an extra chocolatey treat.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <strong class="price">₱55.00/pc</strong>
+
+                            <button class="btn btn-outline-main view-details-btn"
+                                data-name="Moist Chocolate Cupcake with KitKat"
+                                data-description="A rich chocolate cupcake topped with crunchy KitKat pieces for an extra chocolatey treat."
+                                data-price="₱55.00/pc"
+                                data-image="images/product2.jpg">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card product-card h-100">
+                    <img src="images/product3.jpg" class="card-img-top" alt="Blueberry muffins">
+
+                    <div class="card-body">
+                        <span class="badge product-badge">NEW</span>
+
+                        <h5 class="card-title mt-2">
+                            Blueberry muffins with streusel
+                        </h5>
+
+                        <p class="card-text">
+                            A tender blueberry muffin filled with juicy blueberries and topped with a crunchy streusel.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <strong class="price">₱75.00/pc</strong>
+
+                            <button class="btn btn-outline-main view-details-btn"
+                                data-name="Blueberry Muffins with Streusel"
+                                data-description="A tender blueberry muffin filled with juicy blueberries and topped with a crunchy streusel."
+                                data-price="₱75.00/pc"
+                                data-image="images/product3.jpg">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PRODUCT 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card product-card h-100">
+                    <img src="images/product4.jpg" class="card-img-top" alt="Biscoff donut">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Biscoff Donut</h5>
+
+                        <p class="card-text">
+                            A fluffy donut coated with creamy Biscoff spread for a rich caramelized cookie flavor.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <strong class="price">₱35.00/pc</strong>
+
+                            <button class="btn btn-outline-main view-details-btn"
+                                data-name="Biscoff Donut"
+                                data-description="A fluffy donut coated with creamy Biscoff spread for a rich caramelized cookie flavor."
+                                data-price="₱35.00/pc"
+                                data-image="images/product4.jpg">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PRODUCT 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card product-card h-100">
+                    <img src="images/product5.jpg" class="card-img-top" alt="Silvanas">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Silvanas</h5>
+
+                        <p class="card-text">
+                            A delightful frozen cookie sandwich made with buttery layers, creamy filling, and crunchy coating.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <strong class="price">₱35.00/pc</strong>
+
+                            <button class="btn btn-outline-main view-details-btn"
+                                data-name="Silvanas"
+                                data-description="A delightful frozen cookie sandwich made with buttery layers, creamy filling, and crunchy coating."
+                                data-price="₱35.00/pc"
+                                data-image="images/product5.jpg">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PRODUCT 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card product-card h-100">
+                    <img src="images/product6.jpg" class="card-img-top" alt="Pork floss">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Pork Floss</h5>
+
+                        <p class="card-text">
+                            A soft and savory pastry topped with flavorful pork floss for a satisfying bite.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <strong class="price">₱40.00/pc</strong>
+
+                            <button class="btn btn-outline-main view-details-btn"
+                                data-name="Pork Floss"
+                                data-description="A soft and savory pastry topped with flavorful pork floss for a satisfying bite."
+                                data-price="₱40.00/pc"
+                                data-image="images/product6.jpg">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PRODUCT 7 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card product-card h-100">
+                    <img src="images/product7.jpg" class="card-img-top" alt="Caramel cupcake">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Moist Caramel Cupcake</h5>
+
+                        <p class="card-text">
+                            A soft, moist cupcake with a sweet and buttery caramel flavor.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <strong class="price">₱50.00/pc</strong>
+
+                            <button class="btn btn-outline-main view-details-btn"
+                                data-name="Moist Caramel Cupcake"
+                                data-description="A soft, moist cupcake with a sweet and buttery caramel flavor."
+                                data-price="₱50.00/pc"
+                                data-image="images/product7.jpg">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PRODUCT 8 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card product-card h-100">
+                    <img src="images/product8.jpg" class="card-img-top" alt="Cream puff">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Cream Puff</h5>
+
+                        <p class="card-text">
+                            A light and airy pastry filled with smooth, sweet cream.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <strong class="price">₱30.00/pc</strong>
+
+                            <button class="btn btn-outline-main view-details-btn"
+                                data-name="Cream Puff"
+                                data-description="A light and airy pastry filled with smooth, sweet cream."
+                                data-price="₱30.00/pc"
+                                data-image="images/product8.jpg">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PRODUCT 9 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card product-card h-100">
+                    <img src="images/product9.jpg" class="card-img-top" alt="Cheesy ensaymada">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Cheesy ensaymada with salted egg</h5>
+
+                        <p class="card-text">
+                            A soft, buttery ensaymada topped with melted cheese and salted egg for a sweet and savory combination.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <strong class="price">₱40.00/pc</strong>
+
+                            <button class="btn btn-outline-main view-details-btn"
+                                data-name="Cheesy Ensaymada with Salted Egg"
+                                data-description="A soft, buttery ensaymada topped with melted cheese and salted egg for a sweet and savory combination."
+                                data-price="₱40.00/pc"
+                                data-image="images/product9.jpg">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PRODUCT 10 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card product-card h-100">
+                    <img src="images/product10.jpg" class="card-img-top" alt="Double chocolate chip cookies">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Double chocolate chip cookies</h5>
+
+                        <p class="card-text">
+                            A chewy chocolate cookie loaded with chocolate chips for a double dose of chocolate goodness.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <strong class="price">₱35.00/pc</strong>
+
+                            <button class="btn btn-outline-main view-details-btn"
+                                data-name="Double Chocolate Chip Cookies"
+                                data-description="A chewy chocolate cookie loaded with chocolate chips for a double dose of chocolate goodness."
+                                data-price="₱35.00/pc"
+                                data-image="images/product10.jpg">
+                                View Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- PRODUCT DETAILS MODAL -->
+<div class="modal fade" id="productModal" tabindex="-1"
+    aria-labelledby="productModalLabel" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="productModalLabel">
+                    Product Details
+                </h5>
+
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal" aria-label="Close">
+                </button>
+            </div>
+
+            <div class="modal-body text-center">
+
+                <img id="modalImage"
+                    src=""
+                    class="img-fluid rounded-3 mb-3"
+                    alt="Product image">
+
+                <h4 id="modalName"></h4>
+
+                <p id="modalDescription"></p>
+
+                <h5 class="price" id="modalPrice"></h5>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                    class="btn btn-outline-main"
+                    data-bs-dismiss="modal">
+                    Close
+                </button>
+
+                <button type="button"
+                    class="btn btn-main"
+                    id="inquireButton">
+                    Inquire Now
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- CUSTOM ORDER SECTION -->
+<section id="order" class="section-padding">
+    <div class="container">
+
+        <div class="text-center section-heading">
+            <span class="section-label">LET'S MAKE IT SPECIAL</span>
+            <h2>Place an Inquiry</h2>
+            <p>Tell us what you're craving or what you'd like to order.</p>
+        </div>
+
+        <div class="form-container mx-auto">
+
+            <form id="orderForm">
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control"
+                            placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-control"
+                            placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Product</label>
+
+                        <select class="form-select" id="productSelect" required>
+                            <option value="">Choose a product</option>
+                            <option>Moist Vanilla Lemon Cupcake with Blueberries</option>
+                            <option>Moist Chocolate Cupcake with KitKat</option>
+                            <option>Blueberry Muffins with Streusel</option>
+                            <option>Biscoff Donut</option>
+                            <option>Silvanas</option>
+                            <option>Pork Floss</option>
+                            <option>Moist Caramel Cupcake</option>
+                            <option>Cream Puff</option>
+                            <option>Cheesy Ensaymada with Salted Egg</option>
+                            <option>Double Chocolate Chip Cookies</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label">Quantity</label>
+                        <input type="number" min="1" class="form-control"
+                            placeholder="Enter quantity" required>
+                    </div>
+
+                    <div class="col-12">
+                        <label class="form-label">Additional Details</label>
+                        <textarea class="form-control" rows="4"
+                            placeholder="Tell us about your order..."></textarea>
+                    </div>
+
+                    <div class="col-12 text-center">
+                        <button type="submit" class="btn btn-main px-5">
+                            Submit Inquiry
+                        </button>
+                    </div>
+
+                </div>
+            </form>
+
+            <div id="formMessage" class="alert alert-success mt-3 d-none">
+                Your inquiry form was submitted for demonstration!
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- GALLERY SECTION -->
+<section id="gallery" class="section-padding menu-section">
+    <div class="container">
+
+        <div class="text-center section-heading">
+            <span class="section-label">A LITTLE SOMETHING SWEET</span>
+            <h2>Our Gallery</h2>
+            <p>A closer look at our delicious creations.</p>
+        </div>
+
+        <div class="row g-3">
+
+            <div class="col-6 col-md-4">
+                <img src="images/showcase1.jpg"
+                    class="img-fluid gallery-img" alt="Pastry showcase 1">
+            </div>
+
+            <div class="col-6 col-md-4">
+                <img src="images/showcase2.jpg"
+                    class="img-fluid gallery-img" alt="Pastry showcase 2">
+            </div>
+
+            <div class="col-6 col-md-4">
+                <img src="images/showcase3.jpg"
+                    class="img-fluid gallery-img" alt="Pastry showcase 3">
+            </div>
+
+            <div class="col-6 col-md-4">
+                <img src="images/showcase4.jpg"
+                    class="img-fluid gallery-img" alt="Pastry showcase 4">
+            </div>
+
+            <div class="col-6 col-md-4">
+                <img src="images/showcase5.jpg"
+                    class="img-fluid gallery-img" alt="Pastry showcase 5">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- FAQ SECTION -->
+<section id="faq" class="section-padding">
+    <div class="container">
+
+        <div class="text-center section-heading">
+            <span class="section-label">NEED HELP?</span>
+            <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="accordion mx-auto faq-container" id="faqAccordion">
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faqOne">
+                        How can I place an order?
+                    </button>
+                </h2>
+
+                <div id="faqOne" class="accordion-collapse collapse show"
+                    data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        You can submit an inquiry using our website form.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faqTwo">
+                        Do you accept custom orders?
+                    </button>
+                </h2>
+
+                <div id="faqTwo" class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Please contact us to ask about customized orders.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#faqThree">
+                        How can I contact the business?
+                    </button>
+                </h2>
+
+                <div id="faqThree" class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        You can reach us through our social media page.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact-section section-padding">
+    <div class="container text-center">
+
+        <span class="section-label">WE'D LOVE TO HEAR FROM YOU</span>
+        <h2>Let's Connect!</h2>
+        <p>Have questions? Feel free to reach out to us.</p>
+
+        <a href="#" class="btn btn-main">Visit Our Instagram</a>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container text-center">
+
+        <h4>bake'd.</h4>
+        <p>Made with love, served with sweetness.</p>
+
+        <p class="footer-small">
+            © 2026 bake'd. All Rights Reserved.
+        </p>
+
+    </div>
+</footer>
+
+
+<!-- BOOTSTRAP JAVASCRIPT -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<!-- FORM DEMO SCRIPT -->
+<script>
+    document.getElementById("orderForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        document.getElementById("formMessage").classList.remove("d-none");
+
+        this.reset();
+    });
+</script>
+
+
+<!-- PRODUCT DETAILS SCRIPT -->
+<script>
+
+    // Get all View Details buttons
+    const viewButtons = document.querySelectorAll(".view-details-btn");
+
+    // Initialize Bootstrap Modal
+    const modalElement = document.getElementById("productModal");
+    const productModal = new bootstrap.Modal(modalElement);
+
+    // When View Details is clicked
+    viewButtons.forEach(button => {
+
+        button.addEventListener("click", function() {
+
+            const name = this.dataset.name;
+            const description = this.dataset.description;
+            const price = this.dataset.price;
+            const image = this.dataset.image;
+
+            // Display product information
+            document.getElementById("modalName").textContent = name;
+            document.getElementById("modalDescription").textContent = description;
+            document.getElementById("modalPrice").textContent = price;
+
+            // Display product image
+            document.getElementById("modalImage").src = image;
+            document.getElementById("modalImage").alt = name;
+
+            // Save selected product
+            modalElement.dataset.selectedProduct = name;
+
+            // Show modal
+            productModal.show();
+
+        });
+
+    });
+
+
+    // When Inquire Now is clicked
+    document.getElementById("inquireButton").addEventListener("click", function() {
+
+        // Get selected product
+        const selectedProduct = modalElement.dataset.selectedProduct;
+
+        // Automatically select product in inquiry form
+        document.getElementById("productSelect").value = selectedProduct;
+
+        // Close modal
+        productModal.hide();
+
+        // Scroll to inquiry section
+        document.getElementById("order").scrollIntoView({
+            behavior: "smooth"
+        });
+
+    });
+
+</script>
+
+</body>
+</html>
