@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+/* Dark mode is controlled by a "dark" class on <html> (set by useTheme), not by the OS setting. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Bricolage Grotesque', 'Segoe UI', Tahoma, sans-serif;
+  --color-accent: #1f4fff;       /* blue on light backgrounds */
+  --color-accent-soft: #6c8cff;  /* lighter blue on dark backgrounds */
+  --color-surface: #f2f4ff;
+  --color-surface-dark: #0d1020;
+}
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { line-height: 1.6; overflow-wrap: break-word; }
+:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 2px; }
+.dark :focus-visible { outline-color: var(--color-accent-soft); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
