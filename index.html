@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY EXPENSE TRACKER</title>
+
+    <script defer src="script.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        p {
+            color: #555;
+        }
+
+        .section {
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 11px;
+            margin-top: 15px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        #errorMessage {
+            color: red;
+        }
+
+        .expense-item {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #ddd;
+            padding: 12px 0;
+        }
+
+        .expense-item p {
+            margin: 4px 0;
+        }
+
+        .expense-amount {
+            font-weight: bold;
+            color: #dc2626;
+        }
+
+        .total {
+            background-color: #e8f0ff;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+        }
+
+        .empty {
+            text-align: center;
+            color: gray;
+            padding: 15px;
+        }
+
+        @media (max-width: 500px) {
+            body {
+                padding: 15px;
+            }
+
+            .container {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>BRENTYZZ EXPENSE TRACKER</h1>
+        <p style="text-align: center;">Welcome to Brentyzz Expense Tracker! Here you can manage your expenses efficiently.</p>
+
+        <div class="section">
+
+            <h2>Add New Expense</h2>
+
+            <form id="expenseForm">
+
+                <label for="title">Expense Title:</label>
+                <input type="text" id="title" placeholder="Enter expense title">
+
+                <label for="amount">Amount (₱):</label>
+                <input type="number" id="amount" placeholder="Enter amount" step="0.01">
+
+                <label for="category">Category:</label>
+                <select id="category">
+                    <option value="Food">Food</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <button type="submit">Add Expense</button>
+
+                <p id="errorMessage"></p>
+
+            </form>
+
+        </div>
+
+        <div class="section">
+
+            <h2> Brentyzz Expenses</h2>
+
+            <label for="filterCategory">Filter by Category:</label>
+
+            <select id="filterCategory">
+                <option value="All">All Categories</option>
+                <option value="Food">Food</option>
+                <option value="Transport">Transport</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <div id="expenseList"></div>
+
+            <div class="total">
+                <span>Total Amount:</span>
+                <span id="totalAmount">₱0.00</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
